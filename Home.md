@@ -10,12 +10,16 @@ Don't let the zombies get too close otherwise you'll lose your health.
 * Use the mouse pointer to navigate the player. 
 * Once zombie is in view click the mouse to fire bullets.
 
+## Design Plan
+![Screenshot](
+![](https://github.com/niccbebb/VirusZ/blob/main/VirusZ%20Game/images/Image%2026-01-2023%20at%2006.23.jpeg)
 
 ## Screen Shots
+
 ### Screen Shot 1 
 One Sample Conversion with valid data
 
-![Screen Shot](https://github.com/niccbebb/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/Image%2007-03-2022%20at%2004.44.jpg)
+(https://github.com/niccbebb/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/Image%2007-03-2022%20at%2004.44.jpg)
 
 ### Screen Shot 2 
 Entering an invalid distance. 
