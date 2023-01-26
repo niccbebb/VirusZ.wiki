@@ -1,16 +1,17 @@
-# Virus Game
+# VirusZ Game
 ## Description
-This App allows the user to convert distances measured in one unit of distance into another unit of distance, for example it will convert a distance measured in miles into the same distance measured in feet.
+A 2D zombie game created in Greenfoot.
 
-## UML Design
-### Activity Diagram
-*The student should replace this diagram with their own activity or use case diagram using a different colour other than blue.*
-![Activity Diagram](https://github.com/niccbebb/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/ActivityDiagram.jpg)
-### Class Diagram
-*The student should add a Class diagram of their completed App01 here*
-![Screen Shot](https://github.com/niccbebb/ConsoleApps15/blob/master/ConsoleAppProject/Diagrams/ClassDiagram.jpg)
+Aim of the game is to kill all the Zombies. The player is equipped with a gun and ammunition.
+Don't let the zombies get too close otherwise you'll lose your health.
 
-## Required Screen Shots
+**How to play:**
+* Used W,A,S,D keys to move the player.
+* Use the mouse pointer to navigate the player. 
+* Once zombie is in view click the mouse to fire bullets.
+
+
+## Screen Shots
 ### Screen Shot 1 
 One Sample Conversion with valid data
 *The student must replace this screen shot with a similar one containing their name.*
