@@ -30,7 +30,8 @@ Player with no health.
 
 ## Evaluation
 *The student should add five limitations or useful extensions that could be added to the application*
-1. 
-3. 
-4. 
-5. 
+1. Add another level to the game, and make the zombies walk faster.
+2. Alter the bullet spawn, make sure it comes out of the gun itself not the centre of the player.
+3. Create an option for the player to pick up a new gun and use it. 
+4. I added an blood splatter image, I would like to use that next time.
+5. Correct the code for the 'You Lose' text when defeated by the zombies.
